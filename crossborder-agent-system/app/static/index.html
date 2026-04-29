@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cross-Border Commerce Agent OS</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Cross-Border Commerce Agent OS</p>
+          <h1>跨境电商运营 Agent 系统</h1>
+          <p class="lead">面向 Amazon、TikTok Shop、Shopify 与多市场矩阵的智能运营中枢，用多 Agent 协同完成市场洞察、Listing 优化、广告编排、库存节奏和合规治理。</p>
+        </div>
+        <div class="hero-panel">
+          <span>Mission Readiness</span>
+          <strong id="readiness">94%</strong>
+          <small>5 Agents online</small>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <form id="mission-form" class="panel">
+          <label>平台
+            <select name="marketplace">
+              <option>Amazon US</option>
+              <option>TikTok Shop US</option>
+              <option>Shopify Global</option>
+              <option>Shopee SEA</option>
+            </select>
+          </label>
+          <label>类目
+            <input name="category" value="Home & Kitchen" />
+          </label>
+          <label>目标
+            <input name="objective" value="提升新品 30 天转化率" />
+          </label>
+          <label>预算 USD
+            <input name="budget_usd" type="number" value="8000" min="0" />
+          </label>
+          <label>风险偏好
+            <select name="risk_level">
+              <option value="balanced">balanced</option>
+              <option value="conservative">conservative</option>
+              <option value="aggressive">aggressive</option>
+            </select>
+          </label>
+          <button type="submit">生成作战方案</button>
+        </form>
+
+        <section class="panel output">
+          <div class="output-head">
+            <span>Agent Briefing</span>
+            <strong id="mission-id">Awaiting mission</strong>
+          </div>
+          <p id="summary">填写任务参数后，系统将启动多 Agent 协同推演。</p>
+          <div id="strategy" class="strategy"></div>
+        </section>
+      </section>
+
+      <section class="grid" id="signals"></section>
+      <section class="kpis" id="kpis"></section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
